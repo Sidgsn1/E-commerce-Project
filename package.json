@@ -1,0 +1,28 @@
+{
+  "name": "project-ecommerce",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/Sidgsn1/E-commerce-Project#readme",
+  "bugs": {
+    "url": "https://github.com/Sidgsn1/E-commerce-Project/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sidgsn1/E-commerce-Project.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "scripts": {
+    "start": "parcel src/index.html",
+    "build": "parcel build src/index.html",
+    "test": "jest"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  },
+  "dependencies": {
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4"
+  }
+}
